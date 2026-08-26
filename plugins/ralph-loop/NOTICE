@@ -1,0 +1,8 @@
+Ralph Loop for Codex
+
+Derived from the Ralph Loop plugin in anthropics/claude-plugins-official,
+licensed under the Apache License 2.0.
+
+This Codex port changes the manifest, state directory, session binding, hook
+schema, re-entry behavior, safety limits, progress journal, and command
+frontends while preserving the original Ralph workflow.

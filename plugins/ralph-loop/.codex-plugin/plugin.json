@@ -1,0 +1,18 @@
+{
+  "name": "ralph-loop",
+  "version": "1.0.0+codex.20260826163229",
+  "description": "Run bounded self-referential Ralph loops in Codex with completion promises, durable progress, and a trusted Stop hook.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Ralph Loop",
+    "shortDescription": "Iterate on one prompt until it is truly done.",
+    "longDescription": "A hardened Codex port of Anthropic's Ralph Loop with the same-prompt invariant, project-local state, maximum-iteration guard, truthful completion promise, cancellation, and session isolation.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Use $ralph-loop for this task with a bounded iteration count and a truthful completion condition."
+  }
+}

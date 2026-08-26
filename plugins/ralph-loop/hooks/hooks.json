@@ -1,0 +1,17 @@
+{
+  "description": "Codex port of Anthropic Ralph Loop's project-scoped Stop hook.",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/bash \"$PLUGIN_ROOT/hooks/stop-hook.sh\"",
+            "timeout": 30,
+            "statusMessage": "Checking Ralph Loop"
+          }
+        ]
+      }
+    ]
+  }
+}
